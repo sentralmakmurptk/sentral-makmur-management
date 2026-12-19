@@ -1,0 +1,20 @@
+{
+  "name": "Sentral Makmur Business Intelligence",
+  "short_name": "Sentral Makmur",
+  "description": "Dashboard manajemen Sentral Makmur Sejahtera",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f4f5",
+  "theme_color": "#751126",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
