@@ -1,0 +1,20 @@
+{
+  "name": "Sentral Makmur - Dashboard Penjualan",
+  "short_name": "SM Penjualan",
+  "description": "Sentral Makmur Business Intelligence - Dashboard Penjualan",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f4f5",
+  "theme_color": "#751126",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
